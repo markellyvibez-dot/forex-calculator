@@ -21,7 +21,7 @@ tp_price = entry + tp_dist if direction == "Buy" else entry - tp_dist
 st.write("Profit if TP hits:$",round(reward_money,2))
 st.write("Risk:Reward 1:",round(rr,2))
 st.write("SL_ price:", round(sl_price,5))
-st.write("TP_ price:", round(TP_price,5))
+st.write("TP_ price:", round(tp_price,5))
 if rr<1.5:
  st.error("Bad trade! Risk: Reward too low")
 else:
