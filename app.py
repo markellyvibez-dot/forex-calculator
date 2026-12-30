@@ -5,6 +5,8 @@ account=st.number_input("Account$",value=50.0)
 risk_percent=st.number_input("Risk%",value=1.0)
 sl_pips=st.number_input("Stop Loss pips", value=10.0)
 tp_pips=st.number_input("Take Profit pips",value=20.0)
+direction = st.selectbox("Direction", ["Buy", "Sell"])
+entry = st.number_input("Entry Price", value=0.0, format="%.5f")
 risk_money=account* risk_percent /100
 pip_value = 100 if pair == "Gold (XAUUSD)" else 10
 lot=risk_money/(sl_pips*pip_value)
@@ -12,8 +14,14 @@ st.write("Risk money:$",risk_money)
 st.write("Lot size:", round(lot,2))
 reward_money=lot*tp_pips*pip_value
 rr=tp_pips/sl_pips
+sl_dist = sl_pips if pip_value ==100 else sl_pips * 0.0001
+tp_dist = tp_pips if pip_value == 100 else tp_pips * 0.0001
+sl_price = entry - sl_dist if direction == "Buy" else entry + sl_dist
+tp_price = entry + tp_dist if direction == "Buy" else entry - tp_dist
 st.write("Profit if TP hits:$",round(reward_money,2))
 st.write("Risk:Reward 1:",round(rr,2))
+st.write("SL_ price:", round(sl_price,5))
+st.write("TP_ price:", round(TP_price,5))
 if rr<1.5:
  st.error("Bad trade! Risk: Reward too low")
 else:
