@@ -28,10 +28,10 @@ else:
  st.success("Good trade! Risk:Reward is okey")
  st.subheader("Trade Visual")
  if direction =="Buy":
-  st.success(f"TP: abave")
-  st.info("Entry middle")
-  st.error("SL below")
+      st.success(f"TP: abave")
+      st.info("Entry middle")
+      st.error("SL below")
   else:
-  st.error("SL above")
-  st.info("Entry middle")
-  st.success("TP below")
+      st.error("SL above")
+      st.info("Entry middle")
+      st.success("TP below")
