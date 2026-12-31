@@ -1,5 +1,6 @@
 import streamlit as st
 st.title("Mark Elly PSC Trading App")
+st.caption("Trade smart. Risk smart.")
 pair = st.selectbox("pair",["Forex", "Gold (XAUUSD)"])
 account=st.number_input("Account$",value=50.0)
 risk_percent=st.number_input("Risk%",value=1.0)
@@ -35,4 +36,8 @@ else:
   st.write("SL:", sl_price)
   st.write("Entry:", entry)
   st.write("TP:", tp_price)
+ if direction =="Buy":
+    st.line_chart([tp_price, entry, sl_price])
+ else:
+  st.line_chart([sl_price, entry, tp_price])
       
