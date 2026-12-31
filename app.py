@@ -37,7 +37,7 @@ else:
   st.write("Entry:", entry)
   st.write("TP:", tp_price)
  if direction =="Buy":
-    st.line_chart([tp_price, entry, sl_price])
+    st.line_chart([tp_pips,0,-sl_pips])
  else:
-  st.line_chart([sl_price, entry, tp_price])
+  st.line_chart([sl_pips,0,-tp_pips])
       
