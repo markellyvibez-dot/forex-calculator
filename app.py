@@ -27,11 +27,12 @@ if rr<1.5:
 else:
  st.success("Good trade! Risk:Reward is okey")
  st.subheader("Trade Visual")
- if direction =="Buy":
-      st.success(f"TP: abave")
-      st.info("Entry middle")
-      st.error("SL below")
-  else:
-      st.error("SL above")
-      st.info("Entry middle")
-      st.success("TP below")
+ if direction == "Buy":
+  st.write("TP:", tp_price)
+  st.write("Entry:", entry)
+  st.write("SL:", sl_price)
+ else:
+  st.write("SL:", sl_price)
+  st.write("Entry:", entry)
+  st.write("TP:", tp_price)
+      
