@@ -44,4 +44,4 @@ else:
  st.write("Risk:Reward = 1:", round(rr, 2))
  
  
- st.write("Risk:Reward = 1:", round(rr,2))
+ 
