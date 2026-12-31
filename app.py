@@ -40,4 +40,8 @@ else:
     st.line_chart([tp_pips,0,-sl_pips])
  else:
   st.line_chart([sl_pips,0,-tp_pips])
-      
+ rr = tp_pips / sl_pips
+ st.write("Risk:Reward = 1:", round(rr, 2))
+ 
+ 
+ st.write("Risk:Reward = 1:", round(rr,2))
