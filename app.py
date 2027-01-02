@@ -45,5 +45,10 @@ else:
 profit = risk_money * rr
 st.subheader("$ potential profit")
 st.write("profit at TP: $", round(profit, 2))
- 
+if rr >= 2:
+ st.success("Good trade: RR is 1:2 or better")
+elif rr >= 1.5:
+ st.warning("Okey trade: RR is fair")
+else:
+ st.error("poor trade: RR is too low")
  
