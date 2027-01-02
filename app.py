@@ -1,4 +1,4 @@
-import mark elly psc as st
+import streamlit as st
 st.title("Mark Elly PSC Trading App")
 st.caption("Trade smart. Risk smart.")
 pair = st.selectbox("pair",["Forex", "Gold (XAUUSD)"])
