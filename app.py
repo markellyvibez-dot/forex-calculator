@@ -51,4 +51,10 @@ elif rr >= 1.5:
  st.warning("Okey trade: RR is fair")
 else:
  st.error("poor trade: RR is too low")
- 
+ st.subheader("Margin Calculator")
+ leverage = st.selectbox("Leverage",[10, 20, 50, 100, 200, 500])
+ contract = 100 if "Gold" in pair else 1 if pair == "BTCUSD" else 100000
+ price = 1 if pair == 'USDJPY" else entry
+ margin = lot * contract * price / leverage
+ st.write("Margin required: $", round(margin, 2))
+ st.write("Free margin: $", round(balance - margin, 2))
