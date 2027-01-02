@@ -1,7 +1,7 @@
 import streamlit as st
 st.title("Mark Elly PSC Trading App")
 st.caption("Trade smart. Risk smart.")
-pair = st.selectbox("pair",["Forex", "Gold (XAUUSD)"])
+pair = st.selectbox("pair",["EURUSD", "GBPUSD", "USDJPY", "XAUUSD (Gold)", "BTCUSD"])
 account=st.number_input("Account$",value=50.0)
 risk_percent=st.number_input("Risk%",value=1.0)
 sl_pips=st.number_input("Stop Loss pips", value=10.0)
