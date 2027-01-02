@@ -42,6 +42,8 @@ else:
   st.line_chart([sl_pips,0,-tp_pips])
  rr = tp_pips / sl_pips
  st.write("Risk:Reward = 1:", round(rr, 2))
- 
+profit = risk_money * rr
+st.subheader("$ potential profit")
+st.write("profit at TP: $", round(profit, 2))
  
  
